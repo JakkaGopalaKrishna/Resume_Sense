@@ -1,0 +1,79 @@
+1. Technology & IT
+| Job Title                 | Job Description                                                                                                   |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+|   Software Developer      | Design, develop, and maintain software applications using programming languages like Python, Java, or JavaScript. |
+|   Data Analyst            | Collect, process, and analyze data to help organizations make data-driven decisions.                              |
+|   DevOps Engineer         | Automate and streamline deployment and infrastructure operations to improve software delivery.                    |
+|   Cybersecurity Analyst   | Protect networks and systems from cyber threats and unauthorized access.                                          |
+|   IT Support Specialist   | Provide technical assistance and troubleshooting for hardware, software, and network issues.                      |
+
+2. Artificial Intelligence & Data Science
+| Job Title                     | Job Description                                                                                   |
+| ----------------------------- | ------------------------------------------------------------------------------------------------- |
+|   Machine Learning Engineer   | Design algorithms that enable machines to learn from data and make predictions.                   |
+|   Data Scientist              | Analyze complex data, build predictive models, and derive insights for strategic decision-making. |
+|   AI Researcher               | Conduct advanced research in artificial intelligence to develop new models and frameworks.        |
+|   NLP Engineer                | Work with natural language processing tools to enable computers to understand human language.     |
+
+3. Healthcare
+| Job Title                    | Job Description                                                                     |
+| ---------------------------- | ----------------------------------------------------------------------------------- |
+|   Registered Nurse (RN)      | Provide patient care, administer medications, and coordinate with healthcare teams. |
+|   Physician                  | Diagnose and treat illnesses, perform exams, and manage patient care plans.         |
+|   Medical Assistant          | Support physicians with clinical and administrative tasks in medical facilities.    |
+|   Healthcare Administrator   | Manage operations of healthcare facilities, ensuring efficiency and compliance.     |
+
+4. Education
+| Job Title                     | Job Description                                                                 |
+| ----------------------------- | ------------------------------------------------------------------------------- |
+|   Elementary School Teacher   | Teach foundational subjects and manage classroom activities for young children. |
+|   High School Teacher         | Educate students in specific subjects and prepare them for higher education.    |
+|   College Professor           | Teach advanced subjects at the college level and conduct academic research.     |
+|   Education Counselor         | Provide academic and career guidance to students.                               |
+
+5. Business & Finance
+| Job Title                        | Job Description                                                                  |
+| -------------------------------- | -------------------------------------------------------------------------------- |
+|   Accountant                     | Prepare financial reports, manage budgets, and ensure regulatory compliance.     |
+|   Financial Analyst              | Analyze financial data to assist in investment and business decisions.           |
+|   Human Resources (HR) Manager   | Oversee hiring, employee relations, benefits, and compliance with labor laws.    |
+|   Project Manager                | Plan and manage project execution, ensuring scope, timeline, and budget are met. |
+
+6. Design & Creative
+| Job Title            | Job Description                                                             |
+| -------------------- | --------------------------------------------------------------------------- |
+|   Graphic Designer   | Create visual content for branding, marketing, and communication.           |
+|   UI/UX Designer     | Design user interfaces and optimize user experiences for websites and apps. |
+|   Animator           | Create animations for films, games, and digital content.                    |
+|   Content Writer     | Produce written content for websites, blogs, and marketing materials.       |
+
+7. Sales & Marketing
+| Job Title                   | Job Description                                                                |
+| --------------------------- | ------------------------------------------------------------------------------ |
+|   Sales Executive           | Identify leads, pitch products/services, and close sales deals.                |
+|   Digital Marketer          | Plan and execute online marketing strategies using SEO, SEM, and social media. |
+|   Brand Manager             | Oversee brand positioning and campaigns to increase awareness and loyalty.     |
+|   Market Research Analyst   | Study market trends and consumer behavior to support marketing strategies.     |
+
+8. Engineering
+| Job Title               | Job Description                                                  |
+| ----------------------- | ---------------------------------------------------------------- |
+|   Mechanical Engineer   | Design and test mechanical systems and devices.                  |
+|   Civil Engineer        | Plan and oversee construction and infrastructure projects.       |
+|   Electrical Engineer   | Design, develop, and test electrical equipment and systems.      |
+|   Chemical Engineer     | Apply chemistry to develop manufacturing processes and products. |
+
+9. Travel & Hospitality
+| Job Title         | Job Description                                                                     |
+| ----------------- | ----------------------------------------------------------------------------------- |
+|   Hotel Manager   | Oversee daily operations of a hotel, ensuring guest satisfaction and profitability. |
+|   Travel Agent    | Plan and book travel arrangements for individuals and groups.                       |
+|   Tour Guide      | Lead and inform tourists during travel experiences.                                 |
+|   Chef            | Prepare meals, manage kitchen operations, and design menus.                         |
+
+10. Retail & Customer Service
+| Job Title                  | Job Description                                                          |
+| -------------------------- | ------------------------------------------------------------------------ |
+|   Retail Associate         | Assist customers, stock shelves, and handle sales transactions.          |
+|   Customer Support Agent   | Resolve customer inquiries and complaints through phone, email, or chat. |
+|   Store Manager            | Supervise retail staff and operations to meet sales goals.               |
